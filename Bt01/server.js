@@ -1,4 +1,4 @@
-// Bài tập 02: HTTP server bằng Node.js thuần
+// Bài tập 02 - Bt01: HTTP server bằng Node.js thuần
 // Sinh viên: Phạm Ngọc Hiếu
 
 const http = require("node:http");
